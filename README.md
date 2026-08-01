@@ -205,11 +205,3 @@ jupyter notebook
 - Cloud Deployment
 
 ---
-
-<div align="center">
-
-### ⭐ Built with Python • PostgreSQL • Machine Learning • Power BI
-
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&size=18&pause=3000&color=58A6FF&center=true&vCenter=true&width=600&lines=Transforming+Raw+Data+into+Actionable+Business+Insights" alt="Footer Animation"/>
-
-</div>
